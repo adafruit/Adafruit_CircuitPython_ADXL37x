@@ -12,7 +12,7 @@ accelerometer = adafruit_adxl37x.ADXL375(i2c)
 interrupt = digitalio.DigitalInOut(board.GP3)  # Set interrupt dio pin
 
 print("Accelerometer starting...")
-accelerometer.data_rate = accelerometer.DataRate.RATE_800_HZ  # Set Data Rate of accelerometer
+accelerometer.data_rate = adafruit_adxl37x.DataRate.RATE_800_HZ  # Set Data Rate of accelerometer
 accelerometer.range = adafruit_adxl37x.Range.RANGE_200_G  # Set Full Data Range 200g
 accelerometer.enable_data_ready_interrupt()  # Enable Data Ready Interrupt
 
